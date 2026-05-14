@@ -1,0 +1,9 @@
+C:\Users\kguerra\source\repos\JsonWebApi\bin\Release\net9.0-windows\publish\JsonWebApi.exe
+C:\Users\kguerra\source\repos\JsonWebApi\bin\Release\net9.0-windows\publish\appsettings.Development.json
+C:\Users\kguerra\source\repos\JsonWebApi\bin\Release\net9.0-windows\publish\appsettings.json
+C:\Users\kguerra\source\repos\JsonWebApi\bin\Release\net9.0-windows\publish\JsonWebApi.dll
+C:\Users\kguerra\source\repos\JsonWebApi\bin\Release\net9.0-windows\publish\JsonWebApi.deps.json
+C:\Users\kguerra\source\repos\JsonWebApi\bin\Release\net9.0-windows\publish\JsonWebApi.runtimeconfig.json
+C:\Users\kguerra\source\repos\JsonWebApi\bin\Release\net9.0-windows\publish\JsonWebApi.pdb
+C:\Users\kguerra\source\repos\JsonWebApi\bin\Release\net9.0-windows\publish\Microsoft.AspNetCore.OpenApi.dll
+C:\Users\kguerra\source\repos\JsonWebApi\bin\Release\net9.0-windows\publish\Microsoft.OpenApi.dll

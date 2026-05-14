@@ -1,0 +1,6 @@
+@JsonWebApi_HostAddress = http://localhost:5025
+
+GET {{JsonWebApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
